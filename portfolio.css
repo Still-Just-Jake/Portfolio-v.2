@@ -1,0 +1,802 @@
+
+/* ========================================
+   COLOR PALETTE
+======================================== */
+
+:root {
+    --forest: #263e30;
+    --dark-forest: #1b2e23;
+    --olive: #526b50;
+    --brown: #806044;
+    --dark-brown: #604832;
+    --sage: #dce2d3;
+    --cream: #f5f1e8;
+    --paper: #fffdf8;
+    --text: #30392f;
+    --muted: #60675c;
+    --border: #d6d0c2;
+}
+
+
+/* ========================================
+   GENERAL STYLING
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.3;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--brown);
+    outline-offset: 5px;
+}
+
+::selection {
+    background-color: var(--olive);
+    color: white;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+header {
+    background-color: var(--forest);
+    color: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 4px solid var(--brown);
+}
+
+.navigation {
+    max-width: 1300px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #c8aa83;
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.navigation ul a {
+    color: var(--cream);
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navigation ul a:hover {
+    color: #d6bd9a;
+}
+
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+    max-width: 1300px;
+    margin: auto;
+    padding: 95px 5%;
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.eyebrow {
+    color: var(--brown);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    color: var(--forest);
+    font-size: clamp(38px, 5vw, 68px);
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    color: var(--brown);
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 650px;
+}
+
+.accent-line {
+    width: 70px;
+    height: 3px;
+    background-color: var(--brown);
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.button,
+.button-outline {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid var(--forest);
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s,
+                color 0.3s,
+                transform 0.3s;
+}
+
+.button {
+    background-color: var(--forest);
+    color: var(--paper);
+}
+
+.button:hover {
+    background-color: var(--olive);
+    transform: translateY(-2px);
+}
+
+.button-outline {
+    color: var(--forest);
+    background-color: transparent;
+}
+
+.button-outline:hover {
+    background-color: var(--forest);
+    color: var(--paper);
+}
+
+
+/* ========================================
+   PERSONAL PHOTOGRAPH
+======================================== */
+
+.hero-photo {
+    width: 100%;
+    max-width: 370px;
+    margin: auto;
+    background-color: var(--paper);
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    box-shadow: 12px 12px 0 var(--sage);
+}
+
+.hero-photo img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.photo-caption {
+    text-align: center;
+    padding: 18px 10px 10px;
+}
+
+.photo-caption h3 {
+    color: var(--forest);
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.photo-caption p {
+    color: var(--brown);
+    font-size: 13px;
+}
+
+
+/* ========================================
+   PROFESSIONAL VALUES
+======================================== */
+
+.values-banner {
+    background-color: var(--forest);
+    color: var(--cream);
+    border-top: 4px solid var(--brown);
+    border-bottom: 4px solid var(--brown);
+}
+
+.values-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 35px 5%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.value {
+    text-align: center;
+    padding: 15px 25px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.value:last-child {
+    border-right: none;
+}
+
+.value h3 {
+    color: #e2c9a7;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.value p {
+    color: var(--sage);
+    font-size: 14px;
+}
+
+
+/* ========================================
+   GENERAL SECTIONS
+======================================== */
+
+.section {
+    max-width: 1300px;
+    margin: auto;
+    padding: 85px 5%;
+}
+
+.section-title {
+    color: var(--forest);
+    font-size: clamp(32px, 4vw, 46px);
+    margin-bottom: 20px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+
+/* ========================================
+   ABOUT ME
+======================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+.about-text p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.competencies {
+    background-color: var(--paper);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--olive);
+    border-radius: 5px;
+}
+
+.competencies h3 {
+    color: var(--forest);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.competencies > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list span {
+    background-color: var(--sage);
+    color: var(--forest);
+    border-radius: 3px;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   EDUCATIONAL PHILOSOPHY
+======================================== */
+
+.philosophy-section {
+    background-color: var(--sage);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.philosophy-intro {
+    color: var(--muted);
+    max-width: 850px;
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.philosophy-card {
+    background-color: var(--paper);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-bottom: 4px solid var(--olive);
+    border-radius: 5px;
+}
+
+.card-number {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.philosophy-card h3 {
+    color: var(--forest);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.philosophy-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* ========================================
+   PERSONAL INTERESTS
+======================================== */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.interest-card {
+    background-color: var(--paper);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--olive);
+    border-radius: 5px;
+    padding: 30px;
+    transition: box-shadow 0.3s,
+                transform 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(38, 62, 48, 0.08);
+}
+
+.interest-label {
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.interest-card h3 {
+    color: var(--forest);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.interest-card > p:not(.interest-label) {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* ========================================
+   ACADEMIC PROJECTS
+======================================== */
+
+.projects-section {
+    background-color: #e8e9df;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.project-card {
+    background-color: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 8px rgba(38, 62, 48, 0.05);
+    transition: transform 0.3s,
+                box-shadow 0.3s,
+                border-color 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--olive);
+    box-shadow: 0 12px 25px rgba(38, 62, 48, 0.12);
+}
+
+.project-image {
+    display: block;
+    overflow: hidden;
+    background-color: var(--sage);
+    border-bottom: 3px solid var(--olive);
+}
+
+.project-image img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.04);
+}
+
+.project-content {
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-label {
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.project-content h3 {
+    color: var(--forest);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.project-content > p:not(.project-label) {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.project-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+.project-skills span {
+    background-color: var(--sage);
+    color: var(--forest);
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 9px;
+    border-radius: 3px;
+}
+
+.project-link {
+    color: var(--dark-brown);
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    transition: color 0.3s;
+}
+
+.project-link:hover {
+    color: var(--olive);
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   CLOSING SECTION
+======================================== */
+
+.closing-section {
+    background-color: var(--cream);
+    padding: 85px 5%;
+    text-align: center;
+}
+
+.closing-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.closing-content h2 {
+    color: var(--forest);
+    font-size: clamp(30px, 4vw, 44px);
+    margin-bottom: 20px;
+}
+
+.closing-content .accent-line {
+    margin: 0 auto 25px;
+}
+
+.closing-content > p:not(.eyebrow) {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background-color: var(--dark-forest);
+    color: var(--cream);
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 4px solid var(--brown);
+}
+
+footer .logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: var(--sage);
+    font-size: 14px;
+}
+
+.footer-line {
+    width: 60px;
+    height: 1px;
+    background-color: #c8aa83;
+    margin: 25px auto;
+}
+
+footer .copyright {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+
+/* ========================================
+   SMALL DESKTOP AND TABLET
+======================================== */
+
+@media (max-width: 1150px) {
+
+    .project-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        gap: 45px;
+    }
+
+    .navigation ul {
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        grid-template-columns: 1.2fr 1fr;
+        padding: 65px 5%;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .philosophy-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE LAYOUT
+======================================== */
+
+@media (max-width: 700px) {
+
+    html {
+        scroll-padding-top: 150px;
+    }
+
+    .navigation {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 5%;
+    }
+
+    .navigation ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+    }
+
+    .navigation ul a {
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 55px 7%;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero .accent-line {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-photo {
+        max-width: 280px;
+    }
+
+    .values-container {
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+    }
+
+    .value {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 20px;
+    }
+
+    .value:last-child {
+        border-bottom: none;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image img {
+        height: 230px;
+    }
+
+    .closing-section {
+        padding: 55px 6%;
+    }
+
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+}

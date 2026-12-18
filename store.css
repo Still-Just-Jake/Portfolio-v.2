@@ -1,0 +1,124 @@
+
+/* Box Office Records CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f0e9;
+    color: #222222;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #b33c2f;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border: 1px solid #dddddd;
+}
+
+h2 {
+    color: #a12f25;
+}
+
+/* Images */
+
+.wide-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* Record Products */
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.product {
+    background-color: #f4f0e9;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    text-align: center;
+    flex: 1;
+    min-width: 190px;
+}
+
+.product img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.product h3 {
+    color: #a12f25;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #b33c2f;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #81261e;
+}
+
+/* Footer */
+
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
