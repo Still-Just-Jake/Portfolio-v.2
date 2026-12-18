@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Lamont's Italian Kitchen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Lamont's</h1>
+        <h2>Italian Kitchen</h2>
+        <p>A Taste of Italy in Every Bite</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#menu">Menu</a></li>
+            <li><a href="index.html#specials">Specials</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Form -->
+    <div id="ContactUs">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have a question or want to place an order?
+            Give us a call!
+        </p>
+
+        <p>
+            <strong>Phone:</strong> (609) 555-0147
+        </p>
+
+        <p>
+            Or fill out the form below!
+        </p>
+
+        <form action="#" method="get">
+
+            <!-- Type of Question -->
+            <div class="form-shape">
+
+                <label for="query">Type of Question:</label>
+
+                <select name="query" id="query">
+
+                    <option value="order">
+                        Order Question
+                    </option>
+
+                    <option value="menu">
+                        Menu Question
+                    </option>
+
+                    <option value="feedback">
+                        Restaurant Feedback
+                    </option>
+
+                    <option value="other">
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- Name -->
+            <div class="form-shape">
+
+                <label for="name">Name:</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+            <!-- Email -->
+            <div class="form-shape">
+
+                <label for="email">Email:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+            </div>
+
+            <!-- Phone -->
+            <div class="form-shape">
+
+                <label for="phone">Phone Number:</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter your phone number"
+                >
+
+            </div>
+
+            <!-- Message -->
+            <div class="form-shape">
+
+                <label for="message">Your Message:</label>
+
+                <textarea
+                    name="message"
+                    id="message"
+                    placeholder="Enter your message here"
+                ></textarea>
+
+            </div>
+
+            <!-- Submit Button -->
+            <input
+                type="submit"
+                value="Send Message"
+                class="btn"
+            >
+
+        </form>
+
+        <p>
+            This is a sample contact form
+            created for an HTML class project.
+            Messages are not actually sent.
+        </p>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Lamont's Italian Kitchen</p>
+        <p>Phone: (609) 555-0147</p>
+        <p>Website Created for HTML and CSS Class Project</p>
+    </footer>
+
+</body>
+</html>
