@@ -1,0 +1,124 @@
+
+/* The Beauty of Video Games CSS */
+
+/* Main Page */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121a17;
+    color: #eeeeee;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #0b110e;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    color: #8fe0a1;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cccccc;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #28583b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: #1d2922;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #3d5746;
+}
+
+h2 {
+    color: #8fe0a1;
+}
+
+/* Image Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+/* Gallery Items */
+
+.gallery-item {
+    background-color: #29382e;
+    border: 1px solid #4c6954;
+    padding: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Gallery Images */
+
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    cursor: zoom-in;
+    transition: transform 0.3s;
+}
+
+/* Image Hover Effect */
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+/* Gallery Text */
+
+.gallery-item h3 {
+    color: #8fe0a1;
+    margin-bottom: 5px;
+}
+
+.gallery-item p {
+    color: #dddddd;
+    margin-top: 5px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #0b110e;
+    text-align: center;
+    padding: 25px;
+    color: #cccccc;
+}

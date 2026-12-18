@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mathematics of D&D</title>
+    <link rel="stylesheet" href="documentation.css">
+</head>
+
+<body id="top">
+
+    <!-- Navigation Sidebar -->
+
+    <nav>
+
+        <h2>The Mathematics of D&amp;D</h2>
+        <p class="subtitle">A Technical Guide</p>
+
+        <hr>
+
+        <a href="#introduction">Introduction</a>
+        <a href="#dice">Dice and Probability</a>
+        <a href="#ability">Ability Scores</a>
+        <a href="#checks">Ability Checks</a>
+        <a href="#advantage">Advantage and Disadvantage</a>
+        <a href="#examples">Example Calculations</a>
+
+        <hr>
+
+        <a href="portfolio.html">Back to Portfolio</a>
+
+    </nav>
+
+    <!-- Main Content -->
+
+    <main>
+
+        <header>
+
+            <p class="header-label">THE ADVENTURER'S GUIDE</p>
+
+            <h1>The Mathematics of D&amp;D</h1>
+
+            <p>Understanding the numbers behind the adventure.</p>
+
+        </header>
+
+        <!-- Introduction -->
+
+        <section id="introduction">
+
+            <h2>Introduction</h2>
+
+            <p>
+                Dungeons &amp; Dragons is a tabletop roleplaying game
+                in which players create characters and participate
+                in fictional adventures.
+            </p>
+
+            <p>
+                Although the game focuses on storytelling and creativity,
+                mathematics plays an important role in determining the
+                outcome of a player's actions. Players use addition,
+                subtraction, probability, and basic formulas throughout
+                the game.
+            </p>
+
+            <p>
+                This guide explains some of the basic mathematical
+                concepts used in the fifth edition of Dungeons &amp; Dragons.
+            </p>
+
+        </section>
+
+        <!-- Dice and Probability -->
+
+        <section id="dice">
+
+            <h2>Dice and Probability</h2>
+
+            <p>
+                Dungeons &amp; Dragons uses several different types of
+                dice. Each die is named according to the number of
+                sides it has.
+            </p>
+
+            <table>
+
+                <tr>
+                    <th>Die</th>
+                    <th>Number of Sides</th>
+                    <th>Chance of a Specific Number</th>
+                </tr>
+
+                <tr>
+                    <td>D4</td>
+                    <td>4</td>
+                    <td>25%</td>
+                </tr>
+
+                <tr>
+                    <td>D6</td>
+                    <td>6</td>
+                    <td>16.67%</td>
+                </tr>
+
+                <tr>
+                    <td>D8</td>
+                    <td>8</td>
+                    <td>12.5%</td>
+                </tr>
+
+                <tr>
+                    <td>D10</td>
+                    <td>10</td>
+                    <td>10%</td>
+                </tr>
+
+                <tr>
+                    <td>D12</td>
+                    <td>12</td>
+                    <td>8.33%</td>
+                </tr>
+
+                <tr>
+                    <td>D20</td>
+                    <td>20</td>
+                    <td>5%</td>
+                </tr>
+
+            </table>
+
+            <h3>Probability Formula</h3>
+
+            <div class="formula">
+                Probability = Favorable Outcomes / Total Outcomes
+            </div>
+
+            <p>
+                For example, the probability of rolling a 20 on a fair
+                twenty-sided die is 1 divided by 20, or 5%.
+            </p>
+
+        </section>
+
+        <!-- Ability Scores -->
+
+        <section id="ability">
+
+            <h2>Ability Scores</h2>
+
+            <p>
+                Every character has six ability scores that represent
+                their physical and mental capabilities.
+            </p>
+
+            <ul>
+                <li>Strength</li>
+                <li>Dexterity</li>
+                <li>Constitution</li>
+                <li>Intelligence</li>
+                <li>Wisdom</li>
+                <li>Charisma</li>
+            </ul>
+
+            <p>
+                Each ability score has a corresponding modifier.
+                This modifier is added to or subtracted from certain
+                dice rolls.
+            </p>
+
+            <h3>Calculating an Ability Modifier</h3>
+
+            <div class="formula">
+                Modifier = (Ability Score - 10) / 2
+            </div>
+
+            <p>
+                The result is always rounded down to the nearest
+                whole number.
+            </p>
+
+            <table>
+
+                <tr>
+                    <th>Ability Score</th>
+                    <th>Modifier</th>
+                </tr>
+
+                <tr>
+                    <td>8 - 9</td>
+                    <td>-1</td>
+                </tr>
+
+                <tr>
+                    <td>10 - 11</td>
+                    <td>0</td>
+                </tr>
+
+                <tr>
+                    <td>12 - 13</td>
+                    <td>+1</td>
+                </tr>
+
+                <tr>
+                    <td>14 - 15</td>
+                    <td>+2</td>
+                </tr>
+
+                <tr>
+                    <td>16 - 17</td>
+                    <td>+3</td>
+                </tr>
+
+                <tr>
+                    <td>18 - 19</td>
+                    <td>+4</td>
+                </tr>
+
+                <tr>
+                    <td>20</td>
+                    <td>+5</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Ability Checks -->
+
+        <section id="checks">
+
+            <h2>Ability Checks</h2>
+
+            <p>
+                An ability check determines whether a character
+                successfully completes a task. The player rolls
+                a twenty-sided die and adds the appropriate
+                ability modifier.
+            </p>
+
+            <p>
+                If the character is proficient in the skill being
+                used, they also add their proficiency bonus.
+            </p>
+
+            <div class="formula">
+                Total = D20 Roll + Ability Modifier + Proficiency Bonus
+            </div>
+
+            <p>
+                The proficiency bonus is only included when it applies.
+                The total is compared to a Difficulty Class (DC)
+                determined by the Dungeon Master.
+            </p>
+
+            <table>
+
+                <tr>
+                    <th>Difficulty</th>
+                    <th>Difficulty Class</th>
+                </tr>
+
+                <tr>
+                    <td>Very Easy</td>
+                    <td>5</td>
+                </tr>
+
+                <tr>
+                    <td>Easy</td>
+                    <td>10</td>
+                </tr>
+
+                <tr>
+                    <td>Medium</td>
+                    <td>15</td>
+                </tr>
+
+                <tr>
+                    <td>Hard</td>
+                    <td>20</td>
+                </tr>
+
+                <tr>
+                    <td>Very Hard</td>
+                    <td>25</td>
+                </tr>
+
+            </table>
+
+            <p>
+                If the player's total equals or exceeds the
+                Difficulty Class, the ability check is successful.
+            </p>
+
+        </section>
+
+        <!-- Advantage and Disadvantage -->
+
+        <section id="advantage">
+
+            <h2>Advantage and Disadvantage</h2>
+
+            <p>
+                Certain situations allow players to roll two
+                twenty-sided dice instead of one.
+            </p>
+
+            <h3>Advantage</h3>
+
+            <p>
+                When a player has advantage, they roll two D20s
+                and use the higher number.
+            </p>
+
+            <div class="example">
+                First Roll: 7<br>
+                Second Roll: 16<br>
+                <strong>Final Roll: 16</strong>
+            </div>
+
+            <h3>Disadvantage</h3>
+
+            <p>
+                When a player has disadvantage, they roll two
+                D20s and use the lower number.
+            </p>
+
+            <div class="example">
+                First Roll: 7<br>
+                Second Roll: 16<br>
+                <strong>Final Roll: 7</strong>
+            </div>
+
+            <p>
+                If a player needs to roll an 11 or higher before
+                adding modifiers, the probability of success
+                changes depending on the type of roll.
+            </p>
+
+            <table>
+
+                <tr>
+                    <th>Roll Type</th>
+                    <th>Probability of Success</th>
+                </tr>
+
+                <tr>
+                    <td>Normal Roll</td>
+                    <td>50%</td>
+                </tr>
+
+                <tr>
+                    <td>Advantage</td>
+                    <td>75%</td>
+                </tr>
+
+                <tr>
+                    <td>Disadvantage</td>
+                    <td>25%</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Example Calculations -->
+
+        <section id="examples">
+
+            <h2>Example Calculations</h2>
+
+            <h3>Example 1: Ability Modifier</h3>
+
+            <p>
+                A character has a Strength score of 16.
+                What is their Strength modifier?
+            </p>
+
+            <div class="example">
+                (16 - 10) / 2<br>
+                6 / 2<br>
+                <strong>Strength Modifier = +3</strong>
+            </div>
+
+            <h3>Example 2: Ability Check</h3>
+
+            <p>
+                A character attempts to climb a wall with a
+                Difficulty Class of 15. The character rolls a 12,
+                has a Strength modifier of +3, and has an
+                applicable proficiency bonus of +2.
+            </p>
+
+            <div class="example">
+                12 + 3 + 2 = 17<br>
+                17 is greater than 15.<br>
+                <strong>Result: Success</strong>
+            </div>
+
+            <h3>Example 3: Dice Probability</h3>
+
+            <p>
+                What is the probability of rolling a 5 or 6
+                on a six-sided die?
+            </p>
+
+            <div class="example">
+                2 / 6 = 0.3333<br>
+                0.3333 x 100 = 33.33%<br>
+                <strong>Probability: Approximately 33.33%</strong>
+            </div>
+
+            <h3>Conclusion</h3>
+
+            <p>
+                Mathematics is an important part of Dungeons &amp;
+                Dragons. Understanding basic probability, addition,
+                and formulas can help players better understand
+                the rules and make decisions throughout the game.
+            </p>
+
+        </section>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>The Mathematics of D&amp;D</p>
+
+            <p>Technical Documentation Project | Jake Reinstein</p>
+
+            <a href="#top">Back to Top</a>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
